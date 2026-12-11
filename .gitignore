@@ -1,0 +1,20 @@
+# Secretos
+.env
+*.env
+!.env.example
+*.key
+*.pem
+wpa_supplicant*.conf
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Claude Code
+.claude/settings.local.json
+
+# Sistema
+*.log
+.DS_Store

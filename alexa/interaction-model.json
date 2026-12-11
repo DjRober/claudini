@@ -1,0 +1,33 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "claudini",
+      "intents": [
+        { "name": "AMAZON.StopIntent", "samples": [] },
+        { "name": "AMAZON.CancelIntent", "samples": [] },
+        { "name": "AMAZON.HelpIntent", "samples": [] },
+        { "name": "AMAZON.FallbackIntent", "samples": [] },
+        {
+          "name": "PreguntaIntent",
+          "slots": [
+            { "name": "consulta", "type": "AMAZON.SearchQuery" }
+          ],
+          "samples": [
+            "pregunta {consulta}",
+            "preguntale {consulta}",
+            "dile {consulta}",
+            "dime {consulta}",
+            "necesito {consulta}",
+            "quiero {consulta}",
+            "haz {consulta}",
+            "pon {consulta}",
+            "busca {consulta}",
+            "abre {consulta}",
+            "reproduce {consulta}"
+          ]
+        }
+      ],
+      "types": []
+    }
+  }
+}
